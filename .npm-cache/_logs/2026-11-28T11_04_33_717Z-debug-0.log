@@ -1,0 +1,100 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\cloud project\.npmrc
+5 silly config load:file:C:\Users\Ranveer singh\.npmrc
+6 silly config load:file:C:\Users\Ranveer singh\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--offline" "--cache" ".npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\cloud project\.npm-cache\_logs\2026-11-28T11_04_33_717Z-
+10 verbose logfile D:\cloud project\.npm-cache\_logs\2026-11-28T11_04_33_717Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest react@18.3.1
+15 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/react 26ms (cache stale)
+17 silly packumentCache full:https://registry.npmjs.org/react set size:6633619 disposed:false
+18 silly fetch manifest react-dom@18.3.1
+19 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/react-dom 35ms (cache stale)
+21 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8839555 disposed:false
+22 silly fetch manifest react-router-dom@6.30.3
+23 silly packumentCache full:https://registry.npmjs.org/react-router-dom cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/react-router-dom 22ms (cache stale)
+25 silly packumentCache full:https://registry.npmjs.org/react-router-dom set size:2849948 disposed:false
+26 silly fetch manifest lucide-react@^0.468.0
+27 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+28 silly fetch manifest qrcode.react@^4.2.0
+29 silly packumentCache full:https://registry.npmjs.org/qrcode.react cache-miss
+30 silly fetch manifest qr-scanner@^1.4.2
+31 silly packumentCache full:https://registry.npmjs.org/qr-scanner cache-miss
+32 silly fetch manifest recharts@^2.15.4
+33 silly packumentCache full:https://registry.npmjs.org/recharts cache-miss
+34 silly fetch manifest vite@5.4.21
+35 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+36 silly placeDep ROOT lucide-react@ OK for: rollcall-attendance@1.0.0 want: ^0.468.0
+37 silly placeDep ROOT qr-scanner@ OK for: rollcall-attendance@1.0.0 want: ^1.4.2
+38 silly placeDep ROOT qrcode.react@ OK for: rollcall-attendance@1.0.0 want: ^4.2.0
+39 silly placeDep ROOT react@18.3.1 OK for: rollcall-attendance@1.0.0 want: 18.3.1
+40 silly placeDep ROOT react-dom@18.3.1 OK for: rollcall-attendance@1.0.0 want: 18.3.1
+41 silly placeDep ROOT react-router-dom@6.30.3 OK for: rollcall-attendance@1.0.0 want: 6.30.3
+42 silly placeDep ROOT recharts@ OK for: rollcall-attendance@1.0.0 want: ^2.15.4
+43 silly placeDep ROOT vite@ OK for: rollcall-attendance@1.0.0 want: 5.4.21
+44 silly fetch manifest loose-envify@^1.1.0
+45 silly packumentCache full:https://registry.npmjs.org/loose-envify cache-miss
+46 silly fetch manifest scheduler@^0.23.2
+47 silly packumentCache full:https://registry.npmjs.org/scheduler cache-miss
+48 silly fetch manifest loose-envify@^1.1.0
+49 silly packumentCache full:https://registry.npmjs.org/loose-envify cache-miss
+50 silly fetch manifest react-router@6.30.3
+51 silly packumentCache full:https://registry.npmjs.org/react-router cache-miss
+52 silly fetch manifest @remix-run/router@1.23.2
+53 silly packumentCache full:https://registry.npmjs.org/@remix-run%2frouter cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/loose-envify 20ms (cache stale)
+55 silly packumentCache full:https://registry.npmjs.org/loose-envify set size:12559 disposed:false
+56 http fetch GET 200 https://registry.npmjs.org/react-router 28ms (cache stale)
+57 silly packumentCache full:https://registry.npmjs.org/react-router set size:3956113 disposed:false
+58 http fetch GET 200 https://registry.npmjs.org/scheduler 51ms (cache stale)
+59 silly packumentCache full:https://registry.npmjs.org/scheduler set size:5496276 disposed:false
+60 http fetch GET 200 https://registry.npmjs.org/@remix-run%2frouter 79ms (cache stale)
+61 silly packumentCache full:https://registry.npmjs.org/@remix-run%2frouter set size:502004 disposed:false
+62 http fetch GET 200 https://registry.npmjs.org/loose-envify 85ms (cache stale)
+63 silly packumentCache full:https://registry.npmjs.org/loose-envify set size:12559 disposed:false
+64 silly packumentCache full:https://registry.npmjs.org/loose-envify dispose
+65 silly placeDep ROOT loose-envify@1.4.0 OK for: react@18.3.1 want: ^1.1.0
+66 silly fetch manifest js-tokens@^3.0.0 || ^4.0.0
+67 silly packumentCache full:https://registry.npmjs.org/js-tokens cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/js-tokens 17ms (cache stale)
+69 silly packumentCache full:https://registry.npmjs.org/js-tokens set size:41947 disposed:false
+70 silly placeDep ROOT js-tokens@4.0.0 OK for: loose-envify@1.4.0 want: ^3.0.0 || ^4.0.0
+71 silly placeDep ROOT scheduler@0.23.2 OK for: react-dom@18.3.1 want: ^0.23.2
+72 silly fetch manifest react@>=16.8
+73 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+74 http fetch GET 200 https://registry.npmjs.org/react 42ms (cache stale)
+75 silly packumentCache full:https://registry.npmjs.org/react set size:6633619 disposed:false
+76 silly placeDep ROOT @remix-run/router@1.23.2 OK for: react-router-dom@6.30.3 want: 1.23.2
+77 silly placeDep ROOT react-router@6.30.3 OK for: react-router-dom@6.30.3 want: 6.30.3
+78 verbose stack Error: request to https://registry.npmjs.org/vite failed: cache mode is 'only-if-cached' but no cached response is available.
+78 verbose stack     at cacheFetch (C:\Program Files\nodejs\node_modules\npm\node_modules\make-fetch-happen\lib\cache\index.js:12:13)
+78 verbose stack     at async fetch (C:\Program Files\nodejs\node_modules\npm\node_modules\make-fetch-happen\lib\fetch.js:98:7)
+78 verbose stack     at async RegistryFetcher.packument (C:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:90:19)
+78 verbose stack     at async RegistryFetcher.manifest (C:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+78 verbose stack     at async #fetchManifest (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1227:20)
+78 verbose stack     at async #nodeFromEdge (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1065:19)
+78 verbose stack     at async #buildDepStep (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:929:11)
+78 verbose stack     at async Arborist.buildIdealTree (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:182:7)
+78 verbose stack     at async Promise.all (index 1)
+78 verbose stack     at async Arborist.reify (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:114:5)
+79 error code ENOTCACHED
+80 error request to https://registry.npmjs.org/vite failed: cache mode is 'only-if-cached' but no cached response is available.
+81 silly unfinished npm timer reify 1795863874981
+82 silly unfinished npm timer reify:loadTrees 1795863874985
+83 verbose cwd D:\cloud project
+84 verbose os Windows_NT 10.0.26200
+85 verbose node v24.12.0
+86 verbose npm  v11.6.2
+87 verbose exit 1
+88 verbose code 1
+89 error A complete log of this run can be found in: D:\cloud project\.npm-cache\_logs\2026-11-28T11_04_33_717Z-debug-0.log

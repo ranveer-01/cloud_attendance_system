@@ -1,0 +1,412 @@
+# PROJECT: CLOUD-BASED SMART ATTENDANCE MANAGEMENT SYSTEM
+## Phase 1: Complete Frontend Website Development (No Cloud Integration Yet)
+
+### ROLE
+Act as an expert UI/UX designer and senior React.js frontend developer. Build a complete, professional, modern and fully functional frontend website for a university project called "Cloud-Based Smart Attendance Management System".
+
+This is a university-level UCS531 Cloud Computing project at Thapar University.
+
+IMPORTANT: For now, develop ONLY the website frontend. Do not connect AWS, Firebase, databases, cloud services, or real backend APIs. We will integrate AWS cloud services in the next phase.
+
+However, design the entire application architecture so that future cloud integration can be completed easily without redesigning or rewriting the frontend.
+
+---
+
+# 1. TECHNOLOGY STACK
+
+Use:
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Lucide React icons
+- Recharts for charts
+- QR code generation library
+- QR scanner library compatible with browser cameras
+- LocalStorage for temporary demo data
+
+Do not use TypeScript unless absolutely necessary.
+
+Use reusable components and a clean folder structure.
+
+---
+
+# 2. DESIGN AND USER EXPERIENCE
+
+Create a premium-looking university management dashboard.
+
+Design inspiration:
+- Modern SaaS dashboards
+- Professional university portals
+- Clean administrative interfaces
+- Modern analytics dashboards
+
+Visual requirements:
+- Professional navy blue, white and subtle light-blue color palette.
+- Clean typography.
+- Modern sidebar navigation.
+- Responsive top navigation bar.
+- Rounded cards and subtle shadows.
+- Well-designed buttons and forms.
+- Attractive tables.
+- Professional charts.
+- Smooth but subtle transitions.
+- Consistent spacing and alignment.
+- Responsive design for laptops, tablets and mobile phones.
+
+Avoid:
+- Overly bright colors.
+- Excessive animations.
+- Cluttered interfaces.
+- Generic-looking templates.
+- Unnecessary decorative elements.
+
+The website should look like a real commercial university attendance platform, not a basic college assignment.
+
+---
+
+# 3. USER ROLES
+
+Create three separate user experiences:
+
+### A. FACULTY
+
+Faculty dashboard should include:
+
+1. Overview dashboard.
+2. Total courses.
+3. Total enrolled students.
+4. Attendance sessions conducted.
+5. Average attendance percentage.
+6. Recent attendance activity.
+7. Course management.
+8. Student management.
+9. Start attendance session.
+10. Generate temporary QR codes.
+11. Attendance history.
+12. Attendance analytics.
+13. Download attendance reports as CSV.
+14. Identify students with attendance below 75%.
+
+### B. STUDENT
+
+Student dashboard should include:
+
+1. Personal dashboard.
+2. Enrolled courses.
+3. Overall attendance percentage.
+4. Course-wise attendance percentage.
+5. Recent attendance history.
+6. QR scanner page.
+7. Attendance status.
+8. Profile page.
+9. Low-attendance warning when attendance is below 75%.
+
+### C. ADMIN
+
+Admin dashboard should include:
+
+1. Total students.
+2. Total faculty.
+3. Total courses.
+4. Total attendance sessions.
+5. Manage students.
+6. Manage faculty.
+7. Manage courses.
+8. Manage enrollments.
+9. View overall attendance statistics.
+10. Manage user accounts.
+
+---
+
+# 4. PAGES TO BUILD
+
+Create all the following pages:
+
+### Public Pages
+- Login page
+- Forgot password page
+- Landing page
+
+### Faculty Pages
+- Faculty dashboard
+- Course management
+- Course details
+- Student list
+- Create attendance session
+- QR code display
+- Attendance records
+- Attendance analytics
+- Faculty profile
+
+### Student Pages
+- Student dashboard
+- My courses
+- QR scanner
+- Attendance history
+- Attendance details
+- Student profile
+
+### Admin Pages
+- Admin dashboard
+- Manage students
+- Manage faculty
+- Manage courses
+- Manage enrollments
+- System overview
+
+Use role-based routing so that students, faculty and administrators see their respective dashboards.
+
+---
+
+# 5. QR CODE ATTENDANCE FUNCTIONALITY
+
+Build a working frontend demonstration of the QR attendance system.
+
+Faculty workflow:
+1. Faculty selects a course.
+2. Faculty clicks "Start Attendance".
+3. Website creates a demo attendance session.
+4. Generate a QR code with a temporary session identifier.
+5. Display a countdown timer of 60 seconds.
+6. Automatically mark the QR code as expired when the timer finishes.
+7. Allow faculty to generate a new QR code.
+8. Faculty can end the attendance session.
+
+Student workflow:
+1. Student opens the QR scanner page.
+2. Student scans the QR code using the device camera.
+3. Display the scanned session information.
+4. Student clicks "Confirm Attendance".
+5. Show a successful attendance message.
+6. Update the student's attendance history in demo data.
+
+If camera access is unavailable, provide a manual QR/session-code input option.
+
+For this frontend-only phase, simulate QR validation using local demo logic. Clearly keep this logic replaceable with server-side validation later.
+
+Do not claim that frontend-only QR validation is secure or production-ready.
+
+---
+
+# 6. DEMO DATA AND FUNCTIONALITY
+
+Since there is no backend yet, create realistic demo data.
+
+Use sample information such as:
+
+Courses:
+- UCS531 – Cloud Computing
+- UCS503 – Database Management Systems
+- UCS510 – Operating Systems
+- UTA013 – Mathematics
+
+Sample students:
+- Ranveer Singh
+- Manshaan Singh
+- Harmanjot Singh
+
+Use fictional additional students and faculty where necessary.
+
+Include realistic attendance records, dates, course details and percentages.
+
+Make all major frontend features interactive:
+- Buttons should work.
+- Navigation should work.
+- Forms should accept input.
+- Search should work.
+- Filters should work.
+- Tables should update.
+- Dashboard statistics should update.
+- QR code generation should work.
+- Attendance records should update.
+- CSV export should work.
+
+Use LocalStorage to preserve demo changes after refreshing the browser.
+
+---
+
+# 7. MOST IMPORTANT: FUTURE AWS CLOUD INTEGRATION
+
+This requirement is extremely important.
+
+Although we are not connecting AWS now, structure the project so that AWS integration can be added later without major frontend changes.
+
+Use a modular service-layer architecture.
+
+Create a structure similar to:
+
+src/
+  components/
+  pages/
+  layouts/
+  routes/
+  hooks/
+  context/
+  services/
+    authService.js
+    userService.js
+    courseService.js
+    attendanceService.js
+    sessionService.js
+    reportService.js
+  adapters/
+    local/
+      localAuthAdapter.js
+      localUserAdapter.js
+      localCourseAdapter.js
+      localAttendanceAdapter.js
+      localSessionAdapter.js
+    aws/
+      awsAuthAdapter.js
+      awsUserAdapter.js
+      awsCourseAdapter.js
+      awsAttendanceAdapter.js
+      awsSessionAdapter.js
+  config/
+    appConfig.js
+    cloudConfig.js
+  data/
+    mockData.js
+  utils/
+  styles/
+
+Important architectural rules:
+
+1. All pages and components must communicate with the service layer, not directly with LocalStorage or mock data.
+
+2. Create a common interface for every service.
+
+3. Implement the local adapter now using LocalStorage and demo data.
+
+4. Prepare AWS adapter files for future implementation.
+
+5. Do not put AWS credentials, API URLs or AWS-specific logic inside React components.
+
+6. Use a single configuration file to select the data provider:
+   - LOCAL for current development.
+   - AWS for future cloud integration.
+
+7. Switching from LOCAL to AWS should require changing configuration and implementing the AWS service adapters, not rewriting the pages.
+
+8. Use consistent data models for students, faculty, courses, enrollments, sessions and attendance.
+
+9. Prepare authentication context so AWS Cognito can replace the demo login system later.
+
+10. Prepare API-compatible service methods for AWS API Gateway and Lambda.
+
+11. Use environment variables for future cloud configuration.
+
+12. Clearly document which files will need AWS implementation in Phase 2.
+
+### Expected future AWS services
+
+Prepare the architecture for:
+- Amazon Cognito – Authentication.
+- Amazon DynamoDB – Database.
+- AWS Lambda – Backend logic.
+- Amazon API Gateway – REST APIs.
+- Amazon S3 – Frontend hosting.
+- Amazon CloudFront – Content delivery.
+
+Do not install or configure AWS services yet.
+
+---
+
+# 8. DEMO LOGIN SYSTEM
+
+Create demo login credentials for testing:
+
+Faculty:
+Email: faculty@demo.com
+Password: faculty123
+
+Student:
+Email: student@demo.com
+Password: student123
+
+Admin:
+Email: admin@demo.com
+Password: admin123
+
+Allow role-based login.
+
+These are demo-only credentials. Clearly separate them from the future real authentication system.
+
+---
+
+# 9. PROJECT QUALITY REQUIREMENTS
+
+- All pages must be functional.
+- No broken navigation.
+- No empty placeholder pages.
+- No fake buttons.
+- No console errors.
+- No unnecessary dependencies.
+- No hardcoded demo data inside UI components.
+- Reusable components throughout.
+- Good error handling.
+- Responsive layouts.
+- Maintainable code.
+- Consistent naming conventions.
+
+---
+
+# 10. DELIVERABLES
+
+When finished, provide:
+
+1. Complete React frontend source code.
+2. Clean and organized project structure.
+3. Working demo login for all three roles.
+4. Complete faculty dashboard.
+5. Complete student dashboard.
+6. Complete admin dashboard.
+7. Functional QR generation and scanning demonstration.
+8. Working attendance history and analytics.
+9. LocalStorage-based demo data persistence.
+10. README.md with installation and execution instructions.
+11. Documentation explaining the service-layer architecture.
+12. Documentation explaining how AWS will be connected in Phase 2.
+
+---
+
+# 11. DEVELOPMENT WORKFLOW
+
+Work in this order:
+
+Phase 1: Initialize React and Vite project.
+
+Phase 2: Create the complete UI design system, layouts, navigation and reusable components.
+
+Phase 3: Build login and role-based dashboards.
+
+Phase 4: Build faculty features.
+
+Phase 5: Build student features.
+
+Phase 6: Build admin features.
+
+Phase 7: Implement QR generation, camera scanning and demo attendance marking.
+
+Phase 8: Implement analytics, charts, search, filters and CSV export.
+
+Phase 9: Implement LocalStorage and modular service/adapters architecture.
+
+Phase 10: Test every page and functionality.
+
+Phase 11: Write README and AWS integration documentation.
+
+Do not rush through all phases by producing incomplete code.
+
+Build actual source files in the project workspace.
+
+Start by creating the project structure and implementing Phase 1. Continue through the phases until the complete frontend is working.
+
+FINAL REQUIREMENT:
+
+The result must be a polished, fully functional frontend website that can run locally without any cloud account or paid service.
+
+It must also be architected so that we can connect AWS services in Phase 2 with minimal changes and without redesigning the website.

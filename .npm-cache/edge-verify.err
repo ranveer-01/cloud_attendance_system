@@ -1,0 +1,4 @@
+[1128/171140.206:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:108] CreateFile: Access is denied. (0x5)
+[30608:27596:1128/171140.482:FATAL:mojo\public\cpp\platform\platform_channel.cc:187] Check failed: . : Access is denied. (0x5)
+[1128/171140.482:ERROR:third_party\crashpad\crashpad\client\crashpad_client_win.cc:159] crash server failed to launch
+[30608:25616:1128/171140.482:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5

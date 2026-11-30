@@ -1,0 +1,85 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\cloud project\.npmrc
+5 silly config load:file:C:\Users\Ranveer singh\.npmrc
+6 silly config load:file:C:\Users\Ranveer singh\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--offline" "false" "--cache" ".npm-cache" "--no-audit" "--no-fund" "--fetch-retries" "0" "--fetch-timeout" "7000"
+9 verbose logfile logs-max:10 dir:D:\cloud project\.npm-cache\_logs\2026-11-28T11_00_38_175Z-
+10 verbose logfile D:\cloud project\.npm-cache\_logs\2026-11-28T11_00_38_175Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ECONNREFUSED
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 silly idealTree buildDeps
+15 silly fetch manifest lucide-react@^0.468.0
+16 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+17 http fetch GET https://registry.npmjs.org/lucide-react attempt 1 failed with ECONNREFUSED
+18 silly fetch manifest qrcode.react@^4.2.0
+19 silly packumentCache full:https://registry.npmjs.org/qrcode.react cache-miss
+20 http fetch GET https://registry.npmjs.org/qrcode.react attempt 1 failed with ECONNREFUSED
+21 silly fetch manifest qr-scanner@^1.4.2
+22 silly packumentCache full:https://registry.npmjs.org/qr-scanner cache-miss
+23 http fetch GET https://registry.npmjs.org/qr-scanner attempt 1 failed with ECONNREFUSED
+24 silly fetch manifest react@^18.3.1
+25 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+26 http fetch GET https://registry.npmjs.org/react attempt 1 failed with ECONNREFUSED
+27 silly fetch manifest react-dom@^18.3.1
+28 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+29 http fetch GET https://registry.npmjs.org/react-dom attempt 1 failed with ECONNREFUSED
+30 silly fetch manifest react-router-dom@^6.30.3
+31 silly packumentCache full:https://registry.npmjs.org/react-router-dom cache-miss
+32 http fetch GET https://registry.npmjs.org/react-router-dom attempt 1 failed with ECONNREFUSED
+33 silly fetch manifest recharts@^2.15.4
+34 silly packumentCache full:https://registry.npmjs.org/recharts cache-miss
+35 http fetch GET https://registry.npmjs.org/recharts attempt 1 failed with ECONNREFUSED
+36 silly fetch manifest vite@^5.4.21
+37 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+38 http fetch GET https://registry.npmjs.org/vite attempt 1 failed with ECONNREFUSED
+39 silly placeDep ROOT lucide-react@ OK for: rollcall-attendance@1.0.0 want: ^0.468.0
+40 silly placeDep ROOT qr-scanner@ OK for: rollcall-attendance@1.0.0 want: ^1.4.2
+41 silly placeDep ROOT qrcode.react@ OK for: rollcall-attendance@1.0.0 want: ^4.2.0
+42 silly placeDep ROOT react@ OK for: rollcall-attendance@1.0.0 want: ^18.3.1
+43 silly placeDep ROOT react-dom@ OK for: rollcall-attendance@1.0.0 want: ^18.3.1
+44 silly placeDep ROOT react-router-dom@ OK for: rollcall-attendance@1.0.0 want: ^6.30.3
+45 silly placeDep ROOT recharts@ OK for: rollcall-attendance@1.0.0 want: ^2.15.4
+46 silly placeDep ROOT vite@ OK for: rollcall-attendance@1.0.0 want: ^5.4.21
+47 verbose type system
+48 verbose stack FetchError: request to https://registry.npmjs.org/lucide-react failed, reason: connect ECONNREFUSED 127.0.0.1:9
+48 verbose stack     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+48 verbose stack     at ClientRequest.emit (node:events:508:28)
+48 verbose stack     at emitErrorEvent (node:_http_client:108:11)
+48 verbose stack     at _destroy (node:_http_client:962:9)
+48 verbose stack     at onSocketNT (node:_http_client:982:5)
+48 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+49 error code ECONNREFUSED
+50 error syscall connect
+51 error errno ECONNREFUSED
+52 error FetchError: request to https://registry.npmjs.org/lucide-react failed, reason: connect ECONNREFUSED 127.0.0.1:9
+52 error     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+52 error     at ClientRequest.emit (node:events:508:28)
+52 error     at emitErrorEvent (node:_http_client:108:11)
+52 error     at _destroy (node:_http_client:962:9)
+52 error     at onSocketNT (node:_http_client:982:5)
+52 error     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+52 error   code: 'ECONNREFUSED',
+52 error   errno: 'ECONNREFUSED',
+52 error   syscall: 'connect',
+52 error   address: '127.0.0.1',
+52 error   port: 9,
+52 error   type: 'system',
+52 error   requiredBy: '.'
+52 error }
+53 error
+53 error If you are behind a proxy, please make sure that the
+53 error 'proxy' config is set properly.  See: 'npm help config'
+54 silly unfinished npm timer reify 1795863639225
+55 silly unfinished npm timer reify:loadTrees 1795863639225
+56 verbose cwd D:\cloud project
+57 verbose os Windows_NT 10.0.26200
+58 verbose node v24.12.0
+59 verbose npm  v11.6.2
+60 verbose exit 1
+61 verbose code 1
+62 error A complete log of this run can be found in: D:\cloud project\.npm-cache\_logs\2026-11-28T11_00_38_175Z-debug-0.log
