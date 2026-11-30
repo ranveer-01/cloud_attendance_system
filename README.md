@@ -60,6 +60,8 @@ npm install --save-optional "lucide-react@^0.468.0" "recharts@^2.15.4" "qrcode.r
 
 ## Project structure
 
+For a walkthrough of the frontend, local data layer, attendance flows, and planned backend, see the [Rollcall project guide](docs/project-guide.md).
+
 | Directory | Responsibility |
 | --- | --- |
 | `src/pages`, `src/layouts`, `src/routes` | Public pages, role workspaces and guarded routing |
