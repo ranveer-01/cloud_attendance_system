@@ -10,14 +10,15 @@
     "test": "node --test"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "react-router-dom": "6.30.3"
   },
   "optionalDependencies": {
     "lucide-react": "^0.468.0",
-    "qrcode.react": "^4.2.0",
     "qr-scanner": "^1.4.2",
+    "qrcode.react": "^4.2.0",
     "recharts": "^2.15.4"
   },
   "devDependencies": {
